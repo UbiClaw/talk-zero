@@ -1,0 +1,87 @@
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Talk Zero</title>
+        <item>
+            <title>1.1.1</title>
+            <pubDate>Wed, 25 Nov 2026 11:06:00 +0000</pubDate>
+            <link>https://talk-zero.pages.dev</link>
+            <sparkle:fullReleaseNotesLink>https://talk-zero.pages.dev/updates/v1.1.1.html</sparkle:fullReleaseNotesLink>
+            <sparkle:version>1000020</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **터미널 권한 안내 개선** · 2단계에서 명령이 막히면 **터미널에서 명령이 막혔나요?**를 펼쳐 앱 관리 설정을 열고, 터미널 아이콘을 목록으로 바로 드래그할 수 있습니다.
+]]></description>
+            <enclosure url="https://talk-zero.pages.dev/downloads/v1.1.1/build-1000020/Talk-Zero-v1.1.1-macos-arm64.dmg" length="1560081" type="application/octet-stream" sparkle:edSignature="5nuh/FAKFbBRPIhnUE3JwtMiBMxE4p05FopNzfXBqtVNNfmu7UKKLt5m61XsT9n8pflki88RuMRDT9vVTqQcDg=="/>
+        </item>
+        <item>
+            <title>1.1.1</title>
+            <pubDate>Wed, 25 Nov 2026 07:46:49 +0000</pubDate>
+            <link>https://talk-zero.pages.dev</link>
+            <sparkle:fullReleaseNotesLink>https://talk-zero.pages.dev/updates/v1.1.1.html</sparkle:fullReleaseNotesLink>
+            <sparkle:version>1000018</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **터미널 권한 안내 개선** · 2단계에서 명령이 막히면 **터미널에서 명령이 막혔나요?**를 펼쳐 앱 관리 설정을 열고, 터미널 아이콘을 목록으로 바로 드래그할 수 있습니다.
+]]></description>
+            <enclosure url="https://talk-zero.pages.dev/downloads/v1.1.1/build-1000018/Talk-Zero-v1.1.1-macos-arm64.dmg" length="1540523" type="application/octet-stream" sparkle:edSignature="VJD2kvNBMinv7cuQRs8VGhp30wA0ObuFWAWhnJEIlzypFoDTv0rO3uKlEewTeHiAPwxnwUR8DflUzWWfYYUuDw=="/>
+        </item>
+        <item>
+            <title>1.1.0</title>
+            <pubDate>Wed, 25 Nov 2026 06:35:35 +0000</pubDate>
+            <link>https://talk-zero.pages.dev</link>
+            <sparkle:fullReleaseNotesLink>https://talk-zero.pages.dev/updates/v1.1.0.html</sparkle:fullReleaseNotesLink>
+            <sparkle:version>1000016</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **광고 제거 안내 개선** · 필요한 설정을 앱에서 안내합니다. 적용 후 문제가 생기면 **광고 복원**으로 원래 화면을 되돌릴 수 있습니다.
+- **앱 관리 권한 유지** · 이번 버전에서 한 번 허용하면 이후 업데이트에도 권한이 유지됩니다.
+- **메인 창에서 업데이트** · 새 버전을 확인하고 바로 설치할 수 있습니다.
+
+**v1.0.3에서 업데이트한 뒤 권한 안내가 다시 뜨면** 시스템 설정의 **앱 관리**에서 기존 Talk Zero 항목을 제거한 뒤 새 버전을 추가하고 켜 주세요.
+]]></description>
+            <enclosure url="https://talk-zero.pages.dev/downloads/v1.1.0/build-1000016/Talk-Zero-v1.1.0-macos-arm64.dmg" length="1531823" type="application/octet-stream" sparkle:edSignature="T9pm5BVtajf9yMBWDgQJa03ALbDCow5dtX42h4QywDQXAA01trTQWRVESexo3EddwJWYBHRJyyQke6HfdGwaBg=="/>
+        </item>
+        <item>
+            <title>1.1.0</title>
+            <pubDate>Wed, 25 Nov 2026 06:23:10 +0000</pubDate>
+            <link>https://talk-zero.pages.dev</link>
+            <sparkle:fullReleaseNotesLink>https://talk-zero.pages.dev/updates/v1.1.0.html</sparkle:fullReleaseNotesLink>
+            <sparkle:version>1000014</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- **광고 제거 안내 개선** · 필요한 설정을 앱에서 안내합니다. 적용 후 문제가 생기면 **광고 복원**으로 원래 화면을 되돌릴 수 있습니다.
+- **앱 관리 권한 유지** · 이번 버전에서 한 번 허용하면 이후 업데이트에도 권한이 유지됩니다.
+- **메인 창에서 업데이트** · 새 버전을 확인하고 바로 설치할 수 있습니다.
+
+**v1.0.3에서 업데이트한 뒤 권한 안내가 다시 뜨면** 시스템 설정의 **앱 관리**에서 기존 Talk Zero 항목을 제거한 뒤 새 버전을 추가하고 켜 주세요.
+]]></description>
+            <enclosure url="https://talk-zero.pages.dev/downloads/v1.1.0/build-1000014/Talk-Zero-v1.1.0-macos-arm64.dmg" length="1531882" type="application/octet-stream" sparkle:edSignature="lwmW2n1yX6JatIhUnnJSVGV3p20wI/Iq5yT5g2yv3ZWApLRQVzmI+xIJM2EQZxix3+F77dszUBNrK2NTfh14AQ=="/>
+        </item>
+        <item>
+            <title>1.0.3</title>
+            <pubDate>Mon, 23 Nov 2026 07:55:44 +0000</pubDate>
+            <link>https://talk-zero.pages.dev</link>
+            <sparkle:fullReleaseNotesLink>https://talk-zero.pages.dev/updates/v1.0.3.html</sparkle:fullReleaseNotesLink>
+            <sparkle:version>1000007</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Talk Zero를 열면 앱 관리 권한부터 확인합니다. 권한이 필요하면 시스템 설정과 안내가 함께 열리고, 허용이 확인되면 메인 화면이 표시됩니다.
+- 광고 제거·복원 직전에도 권한을 확인합니다. 권한이 없으면 카카오톡을 종료하거나 파일을 변경하기 전에 허용 방법을 안내합니다.
+]]></description>
+            <enclosure url="https://talk-zero.pages.dev/downloads/v1.0.3/build-1000007/Talk-Zero-v1.0.3-macos-arm64.dmg" length="1576801" type="application/octet-stream" sparkle:edSignature="nqClFzT5lNBQ5w72pxUSpuSbNo/a5R1jhCz5CJnHyHydj1+ZfBmG7X00CHhY+CxafVZJvAKBPA8FdT6yb0ydDg=="/>
+        </item>
+    </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: apg1DUh5N/OnLR5Jsnke7s3IK8bSeaNTZwezTppgKLfC8tm++eaI4ftfwLBM/IWJ8z8qLQz3x3GFlgJOny19CA==
+length: 7223
+-->

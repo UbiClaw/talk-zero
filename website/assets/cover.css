@@ -1,0 +1,267 @@
+.collection-page.product-talk-zero {
+  --cover-paper: #fff6cf;
+  --cover-ink: #322817;
+  --accent: #816018;
+}
+.talk-cover {
+  color: var(--cover-ink);
+  background: var(--cover-paper);
+}
+.talk-cover .talk-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, .84fr);
+  gap: clamp(36px, 6vw, 96px);
+  align-items: center;
+}
+.talk-cover .talk-copy h1 {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  padding: .29em .45em .34em;
+  color: #2e2519;
+  background: #ffd43e;
+  border-radius: .45em .45em .45em .09em;
+  font-size: clamp(43px, 5.5vw, 84px);
+  font-weight: 750;
+  line-height: 1.16;
+  letter-spacing: -.04em;
+  word-break: keep-all;
+}
+.talk-cover .talk-copy h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -.19em;
+  width: .41em;
+  height: .25em;
+  background: #ffd43e;
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+.talk-cover .talk-copy__description {
+  margin: 31px 0 0;
+  color: #524634;
+  font-size: clamp(15px, 1.24vw, 18px);
+  line-height: 1.8;
+  word-break: keep-all;
+}
+.talk-cover .cover-actions { justify-content: start; margin-top: 20px; }
+.talk-cover .cover-platform { text-align: left; color: #63553b; }
+.talk-cover .talk-demo { width: 100%; max-width: 464px; justify-self: end; }
+.talk-cover .talk-compare {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  text-align: right;
+}
+.talk-cover .talk-compare legend {
+  float: left;
+  padding: 7px 0;
+  color: #42311a;
+  font-size: 16px;
+  font-weight: 720;
+  line-height: 1.5;
+  letter-spacing: -.025em;
+}
+.talk-cover .talk-compare > input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.talk-cover .talk-compare > label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  margin: 0 0 0 2px;
+  box-sizing: border-box;
+  padding: 0 14px;
+  border: 1px solid #ad9763;
+  border-radius: 999px;
+  color: #55452b;
+  font-size: 13px;
+  font-weight: 650;
+  vertical-align: middle;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.talk-cover .talk-compare > input:checked + label {
+  background: #3d321f;
+  border-color: #3d321f;
+  color: #fff9e4;
+}
+.talk-cover .talk-compare > input:focus-visible + label {
+  outline: 2px solid #4c3a1c;
+  outline-offset: 3px;
+}
+.talk-cover .talk-measure {
+  clear: both;
+  display: flex;
+  align-items: stretch;
+  gap: 13px;
+  margin-top: 14px;
+  text-align: left;
+}
+.talk-cover .talk-list-frame {
+  --row: 48px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  height: calc(56px + 5 * var(--row) + 2px);
+  overflow: hidden;
+  box-sizing: border-box;
+  border: 1px solid #9e8b5f;
+  border-radius: 15px;
+  background: #fffdf4;
+}
+.talk-cover .talk-list-frame__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 0 0 56px;
+  box-sizing: border-box;
+  padding: 0 18px;
+  border-bottom: 1px solid #ece7d7;
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 750;
+  letter-spacing: -.035em;
+}
+.talk-cover .talk-list-frame__heading svg {
+  width: 22px;
+  height: 22px;
+  color: #7d704e;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.talk-cover .talk-list { flex: 1; min-height: 0; margin: 0; padding: 0 16px; list-style: none; overflow: hidden; }
+.talk-cover .talk-list li {
+  display: grid;
+  grid-template-columns: 33px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+  height: var(--row);
+  box-sizing: border-box;
+  border-bottom: 1px solid #ece8da;
+}
+.talk-cover .talk-list i {
+  display: grid;
+  place-items: center;
+  width: 33px;
+  height: 33px;
+  border-radius: 12px;
+  color: #5b3427;
+  background: #f8d5ba;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 700;
+}
+.talk-cover .talk-list li:nth-child(2) i { color: #415237; background: #dbe6bf; border-radius: 50%; }
+.talk-cover .talk-list li:nth-child(3) i { color: #533c64; background: #e3d8f0; }
+.talk-cover .talk-list li:nth-child(4) i { color: #843948; background: #f8d8de; border-radius: 50%; }
+.talk-cover .talk-list li:nth-child(5) i { color: #674827; background: #f4deb1; }
+.talk-cover .talk-list li:last-child { border-bottom-color: transparent; }
+.talk-cover .talk-list strong,
+.talk-cover .talk-list small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.talk-cover .talk-list strong { font-size: 13px; line-height: 1.48; font-weight: 680; }
+.talk-cover .talk-list small,
+.talk-cover .talk-list time { color: #716852; font-size: 11px; line-height: 1.45; }
+.talk-cover .talk-list time { align-self: start; margin-top: 8px; font-variant-numeric: tabular-nums; }
+.talk-cover .talk-list__extra small { color: var(--cover-ink); font-size: 12px; font-weight: 600; }
+.talk-cover .talk-list__status { display: grid; justify-items: end; gap: 2px; }
+.talk-cover .talk-list__status time { margin: 0; }
+.talk-cover .talk-unread {
+  min-width: 16px;
+  border-radius: 8px;
+  background: #b7373e;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+}
+.talk-cover .talk-list-frame__ad {
+  display: grid;
+  place-items: center;
+  flex: 0 0 calc(2 * var(--row));
+  box-sizing: border-box;
+  border-top: 1px dashed #b8a77d;
+  color: #6e5d38;
+  background: repeating-linear-gradient(-45deg, #f5edd4 0 7px, #ece1c0 7px 8px);
+  font-size: 13px;
+  font-weight: 620;
+}
+.talk-cover .talk-measure__ruler {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  border-block: 1px solid #9d8753;
+  color: #67532e;
+}
+.talk-cover .talk-measure__ruler::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: #a18d59;
+}
+.talk-cover .talk-measure__ruler span {
+  z-index: 1;
+  padding: 8px 0;
+  background: var(--cover-paper);
+  font-size: 11px;
+  line-height: 1;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+.talk-cover .talk-compare__caption {
+  margin: 12px 35px 0 0;
+  color: #675537;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+  word-break: keep-all;
+}
+.talk-cover .talk-list li.talk-list__extra,
+.talk-cover .talk-compare__after { display: none; }
+.talk-cover #talk-after:checked ~ .talk-measure .talk-list__extra { display: grid; }
+.talk-cover #talk-after:checked ~ .talk-measure .talk-list-frame__ad,
+.talk-cover #talk-after:checked ~ .talk-compare__caption .talk-compare__before { display: none; }
+.talk-cover #talk-after:checked ~ .talk-compare__caption .talk-compare__after { display: inline; }
+@media (prefers-reduced-motion: no-preference) {
+  .talk-cover #talk-after:checked ~ .talk-measure .talk-list__extra {
+    animation: talk-reveal 480ms ease-out backwards;
+  }
+  .talk-cover #talk-after:checked ~ .talk-measure .talk-list__extra:last-child { animation-delay: 100ms; }
+  @keyframes talk-reveal {
+    from { opacity: 0; transform: translateY(4px); }
+  }
+}
+@media (max-width: 800px) {
+  .talk-cover .talk-layout { grid-template-columns: minmax(0, 1fr) minmax(275px, .95fr); gap: 25px; }
+  .talk-cover .talk-copy h1 { font-size: clamp(40px, 5.3vw, 53px); }
+  .talk-cover .talk-copy__description br { display: none; }
+  .talk-cover .talk-measure { gap: 7px; }
+}
+@media (max-width: 650px) {
+  .talk-cover .talk-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .talk-cover .talk-copy h1 { font-size: clamp(41px, 10.7vw, 59px); }
+  .talk-cover .talk-copy__description { margin-top: 22px; }
+  .talk-cover .talk-demo { max-width: 450px; justify-self: start; }
+  .talk-cover .talk-list-frame { --row: 44px; }
+  .talk-cover .talk-compare__caption { margin-right: 26px; }
+}

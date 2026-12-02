@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "bundle_identifier": "io.github.hoonably.talk-zero",
+  "certificate_sha256": "dbbefc82da2c813de2cc1f0ae0025fc79ea11d896dab0168524b2ec318b89234",
+  "certificate_sha1": "F4CB9A076C330132DA3515BE88A23BCE52E7F56A",
+  "name": "Talk Zero Persistent Code Signing"
+}

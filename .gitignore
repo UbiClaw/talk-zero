@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+macos/.build/
+dist/
+*.private-key
+sparkle-private-key
+
+# Keep the pinned signing archive in the private distribution checkout.
+identity.p12.aesgcm

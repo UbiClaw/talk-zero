@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>2006</key>
+	<dict>
+		<key>Version</key>
+		<string>26.9.0</string>
+		<key>ConstraintOffset</key>
+		<integer>16623</integer>
+		<key>OriginalSHA256</key>
+		<string>21842c678fde4ce88583ad7c3b42863e7ac91daba7b5f6d106b06714020257be</string>
+		<key>PatchedSHA256</key>
+		<string>5b390fa1f15830ca2d32f332aa38c8f50f2551f6b761d71d2bc8a07c7d16e4c5</string>
+	</dict>
+	<key>2010</key>
+	<dict>
+		<key>Version</key>
+		<string>26.10.0</string>
+		<key>ConstraintOffset</key>
+		<integer>16683</integer>
+		<key>OriginalSHA256</key>
+		<string>06bc6a9d67960a1933b6098094c39b56596e3c41afe41531bb50c03d1ee1eabe</string>
+		<key>PatchedSHA256</key>
+		<string>91472299031e71b6e5715cbda2000fe2cb28c84e9c9d19839299cdf45c663499</string>
+	</dict>
+</dict>
+</plist>

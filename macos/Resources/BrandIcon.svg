@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <title>Talk Zero</title>
+  <rect x="64" y="64" width="896" height="896" rx="236" fill="#F5CC40"/>
+  <path d="M599 345L347 345C297 345 257 385 257 435L257 565C257 615 297 655 347 655L355 655L355 741L463 655L631 655C681 655 721 615 721 565L721 462" stroke="#302710" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M721 266.25C728.5 318.75 746 337.5 798.5 345C746 352.5 728.5 371.25 721 423.75C713.5 371.25 696 352.5 643.5 345C696 337.5 713.5 318.75 721 266.25Z" fill="#302710"/>
+</svg>
